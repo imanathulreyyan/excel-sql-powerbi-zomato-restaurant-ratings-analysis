@@ -139,7 +139,7 @@ Files: [`sql/queries.sql`](sql/queries.sql) and the result screenshots in [`sql/
 
 `sql/queries.sql` contains all 23 queries in six parts. Result screenshots are included for the 8 key queries (4, 7, 9, 10, 13, 15, 17 and 19), which are linked in the table below.
 
-Export the cleaned sheet as CSV and import it into DB Browser for SQLite as `zomato_import` with **Column names in first line** ticked. Then run **PART 0**, which builds the typed table `zomato` and the view `v_rated` (rated restaurants only). Part 6 creates three views for Power BI.
+Export the cleaned sheet as CSV and import it into DB Browser for SQLite as `zomato_clean` with **Column names in first line** ticked. Then run **PART 0**, which builds the typed table `zomato` and the view `v_rated` (rated restaurants only). Part 6 creates three views for Power BI.
 
 | # | Query | What it answers |
 |---|---|---|
