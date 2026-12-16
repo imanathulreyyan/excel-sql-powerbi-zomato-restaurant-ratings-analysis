@@ -7,7 +7,7 @@
 
 An end-to-end project by **Imanathul Reyyan** that cleans the Zomato Bangalore restaurant listings in **Excel**, analyses them with **SQL**, and presents the findings in a **Power BI** dashboard.
 
-[Zomato.png](powerbi/Zomato.png) 
+![Dashboard](powerbi/Zomato_Restaurants_Dashboard.png) 
 
 ## 🎯 Business Question
 
@@ -102,14 +102,17 @@ DIVIDE (
 ## 📁 Repo Structure
 
 ```
-├── README.md
-├── .gitignore
-├── data/                 # download zomato.csv from Kaggle (not stored here)
-├── excel/                # workbook
+excel-sql-powerbi-zomato-restaurant-ratings-analysis/
+├── excel/
+│   └── Zomato_Restaurants_Analysis.xlsx
 ├── sql/
 │   ├── queries.sql
-│   └── images/           # query result screenshots
-└── powerbi/              # .pbix + dashboard png
+│   └── images/              # 8 query result screenshots
+├── data/                    # download zomato.csv from Kaggle (not stored here)              
+└── powerbi/
+    ├── Zomato_Restaurants_Analysis.pbix
+    ├── Zomato_Restaurants_Dashboard.pdf
+    └── Zomato_Restaurants_Dashboard.png
 ```
 
 ## 🔁 How to Reproduce
@@ -129,3 +132,5 @@ DIVIDE (
 
 **Imanathul Reyyan**, BSc Applied Data Analytics, University of Colombo
 🔗 GitHub: [imanathulreyyan](https://github.com/imanathulreyyan) | 🌐 Portfolio: [imanathulreyyan.github.io](https://imanathulreyyan.github.io)
+
+*Project 18 of 19 in my data analytics portfolio (Excel → SQL → Power BI → combined projects).*
