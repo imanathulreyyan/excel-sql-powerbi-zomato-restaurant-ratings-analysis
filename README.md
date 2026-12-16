@@ -7,7 +7,7 @@
 
 An end-to-end project by **Imanathul Reyyan** that cleans the Zomato Bangalore restaurant listings in **Excel**, analyses them with **SQL**, and presents the findings in a **Power BI** dashboard.
 
-[Dasdboard](powerbi/Zomato.png) 
+[Zomato.png](powerbi/Zomato.png) 
 
 ## 🎯 Business Question
 
