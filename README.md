@@ -7,6 +7,8 @@
 
 An end-to-end project by **Imanathul Reyyan** that cleans the Zomato Bangalore restaurant listings in **Excel**, analyses them with **SQL**, and presents the findings in a **Power BI** dashboard.
 
+[Dasdboard](powerbi/Zomato.png) 
+
 ## 🎯 Business Question
 
 > **What makes a restaurant rated well on Zomato in Bangalore?**
@@ -45,8 +47,6 @@ All figures are from **9,187 rated restaurants** (12,106 unique restaurants afte
 
 ## 🧹 Data Cleaning (Excel)
 
-Every step is recorded in [`excel/Zomato_Cleaning_Log.csv`](excel/Zomato_Cleaning_Log.csv).
-
 | Step | Action | Result |
 |------|--------|--------|
 | 1 | Removed text-heavy and unused columns (reviews, menu, url, phone, address, dish liked, listed-in fields) | 9 columns kept |
@@ -66,7 +66,7 @@ Every step is recorded in [`excel/Zomato_Cleaning_Log.csv`](excel/Zomato_Cleanin
 ## 📊 Stage 1: Excel
 
 - Table `tblZomato`, 7 PivotTables with charts, an Insights sheet and a Cleaning Log sheet
-- Workbook: `Zomato_Restaurants_Analysis.xlsx` (add it to the `excel/` folder)
+- Workbook: [Zomato_Restaurants_Analysis.xlsx](excel/Zomato_Restaurants_Analysis.xlsx)
 
 ## 🗄️ Stage 2: SQL
 
@@ -88,7 +88,6 @@ The file also covers rating distribution, online order, online × booking, price
 ## 📈 Stage 3: Power BI
 
 - **5 KPI cards, 7 charts, 3 slicers** (Location, Restaurant Type, Online Order)
-- Custom dark background: [`powerbi/Zomato_Dashboard_Background.png`](powerbi/Zomato_Dashboard_Background.png)
 - Comparison charts start their axis at **3.0** to make differences readable; this is stated in the chart subtitles.
 - Measures are in the `.pbix` file. Example:
 
@@ -106,11 +105,11 @@ DIVIDE (
 ├── README.md
 ├── .gitignore
 ├── data/                 # download zomato.csv from Kaggle (not stored here)
-├── excel/                # workbook + Zomato_Cleaning_Log.csv
+├── excel/                # workbook
 ├── sql/
 │   ├── queries.sql
 │   └── images/           # query result screenshots
-└── powerbi/              # .pbix + dashboard background
+└── powerbi/              # .pbix + dashboard png
 ```
 
 ## 🔁 How to Reproduce
