@@ -7,7 +7,7 @@
 
 A combined **Excel + SQL + Power BI** project that answers one business question: **which factors go together with a high Zomato rating in Bangalore, and where are the best restaurants?** The same numbers are produced in every tool, so each stage can be checked against the others.
 
-![Dashboard](powerbi/Zomato_Dashboard.png)
+![Dashboard](powerbi/Zomato_Restaurants_Dashboard.png)
 
 ---
 
@@ -85,8 +85,6 @@ Helper columns added in Excel: `Rating`, `Rating Status`, `Cost For Two`, `Cost 
 
 ## 🧹 Data Cleaning
 
-Every step is recorded in [`excel/Zomato_Cleaning_Log.csv`](excel/Zomato_Cleaning_Log.csv) and in the `Cleaning_Log` sheet of the workbook.
-
 | Step | Action | Result |
 |---|---|---|
 | 1 | Removed text-heavy and unused columns (`reviews_list`, `menu_item`, `url`, `phone`, `address`, `dish_liked`, `listed_in(type)`, `listed_in(city)`) | 9 columns kept |
@@ -148,22 +146,22 @@ Export the cleaned sheet as CSV and import it into DB Browser for SQLite as `zom
 | 1 | Preview | First rows of the table |
 | 2 | Size | Rows, locations, cuisines |
 | 3 | Rating status | How many restaurants have a rating |
-| 4 | Overall KPIs | [Screenshot](sql/images/q04_overall_kpis.png) |
+| 4 | Overall KPIs | [Overall KPIs](sql/images/q04_overall_kpis.png) |
 | 5 | Rating distribution | Half-star bands |
 | 6 | Online ordering vs rating | Average rating with and without |
-| 7 | Table booking vs rating | [Screenshot](sql/images/q07_table_booking.png) |
+| 7 | Table booking vs rating | [Table booking vs rating](sql/images/q07_table_booking.png) |
 | 8 | Online ordering and booking together | 2 x 2 comparison |
-| 9 | Price band vs rating | [Screenshot](sql/images/q09_price_band.png) |
-| 10 | Votes band vs rating | [Screenshot](sql/images/q10_votes_band.png) |
+| 9 | Price band vs rating | [Price band vs rating](sql/images/q09_price_band.png) |
+| 10 | Votes band vs rating | [Votes band vs rating](sql/images/q10_votes_band.png) |
 | 11 | Votes quartiles | `NTILE(4)` quartiles against rating |
 | 12 | Price band and table booking | Do booking and price overlap? |
-| 13 | Top 10 cuisines | [Screenshot](sql/images/q13_top_cuisines.png) |
+| 13 | Top 10 cuisines | [Top 10 cuisines](sql/images/q13_top_cuisines.png) |
 | 14 | Bottom 10 cuisines | Lowest rated cuisines (50+ rated) |
-| 15 | Top 10 locations | [Screenshot](sql/images/q15_top_locations.png) |
+| 15 | Top 10 locations | [Top 10 locations](sql/images/q15_top_locations.png) |
 | 16 | Bottom 10 locations | Lowest rated areas (50+ rated) |
-| 17 | Restaurant types | [Screenshot](sql/images/q17_restaurant_types.png) |
+| 17 | Restaurant types | [Restaurant types](sql/images/q17_restaurant_types.png) |
 | 18 | Best known restaurants | The 10 with the most votes |
-| 19 | Hidden gems | [Screenshot](sql/images/q19_hidden_gems.png) |
+| 19 | Hidden gems | [Hidden gems](sql/images/q19_hidden_gems.png) |
 | 20 | Best restaurant in each busy area | `RANK() OVER (PARTITION BY ...)` |
 | 21 | Chains | Names found in the most locations |
 | 22 | Driver summary view | Each factor with its gap to the overall average |
@@ -265,7 +263,7 @@ The query returns 15 rows; the full list is in `sql/queries.sql` output.
 
 ## 📉 Stage 3: Power BI
 
-Files: [`powerbi/Zomato_Restaurants.pbix`](powerbi/Zomato_Restaurants.pbix), [`powerbi/Zomato_Dashboard.pdf`](powerbi/Zomato_Dashboard.pdf), [`powerbi/Zomato_Dashboard.png`](powerbi/Zomato_Dashboard.png) and the canvas image [`powerbi/Zomato_Dashboard_Background.png`](powerbi/Zomato_Dashboard_Background.png)
+Files: [`powerbi/Zomato_Restaurants_Analysis.pbix`](powerbi/Zomato_Restaurants_Analysis.pbix), [`powerbi/Zomato_Restaurants_Dashboard.pdf`](powerbi/Zomato_Restaurants_Dashboard.pdf) and [`powerbi/Zomato_Restaurants_Dashboard.png`](powerbi/Zomato_Restaurants_Dashboard.png) 
 
 A one-page dashboard built on the cleaned data (12,106 restaurants, 9,187 rated) with a custom dark red and black canvas.
 
@@ -297,19 +295,16 @@ The other measures (average rating, rated restaurants, the booking and price lif
 ```
 excel-sql-powerbi-zomato-restaurant-ratings-analysis/
 ├── README.md
-├── .gitignore
 ├── excel/
 │   ├── Zomato_Restaurants_Analysis.xlsx
-│   └── Zomato_Cleaning_Log.csv
 ├── sql/
 │   ├── queries.sql
 │   └── images/            (8 query result screenshots)
 ├── data/                  (raw CSV is not stored, see Dataset)
 └── powerbi/
-    ├── Zomato_Restaurants.pbix
-    ├── Zomato_Dashboard.pdf
-    ├── Zomato_Dashboard.png
-    └── Zomato_Dashboard_Background.png
+    ├── Zomato_Restaurants_Analysis.pbix
+    ├── Zomato_Restaurants_Dashboard.pdf
+    ├── Zomato_Restaurants_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
@@ -340,4 +335,4 @@ BSc Applied Data Analytics, University of Colombo
 
 🔗 [LinkedIn](https://www.linkedin.com/in/imanathul-reyyan) · 🌐 [Portfolio](https://imanathulreyyan.github.io)
 
-*Data: Zomato Bangalore Restaurants, Kaggle.*
+*Project 18 of 19 in my data analytics portfolio (Excel → SQL → Power BI → combined projects).*
